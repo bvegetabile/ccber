@@ -10,16 +10,16 @@ Academy of Sciences*. September 26, 2017. 114 (39) 10390-10395
 Installing `ccber`
 ------------------
 
-The package `devtools` is required to install this `R` package from this
+The package `pak` is required to install this `R` package from this
 Github repository. Install this package first if it is not already
 installed.
 
-    install.packages('devtools', dependencies = TRUE)
+    install.packages('pak')
 
 Once that package has been installed, use the following to install
 `ccber`
 
-    devtools::install_github('bvegetabile/ccber')
+    pak::pkg_install("bvegetabile/ccber")
 
 Load the package to begin analysis!
 
